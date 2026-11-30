@@ -19,7 +19,6 @@ permitido (3.0 segundos) y calcular el consumo total y promedio de tokens.
 
 *Medir satisfacción:* Calcular el porcentaje de feedback positivo por categoría de consulta, ignorando los
 casos donde el usuario no dejó valoración (None).
-###DATASET SIMULADO (PYTHON PURO)
 
 ## Resultados: 
 1. Se detectaron dos Alertas de Seguridad una en el log 2 del departamento de Ventas y otra en el log 5 del departamento de seguridad. 
